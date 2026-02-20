@@ -1,0 +1,17 @@
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #000;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Loading overlay */
+.a-loader-title {
+  font-family: 'Segoe UI', sans-serif !important;
+  color: #FFA500 !important;
+  background-color: rgba(0, 0, 0, 0.85) !important;
+}
